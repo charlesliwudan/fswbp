@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Oswald:wght@500;600&display=swap');
+
+:root {
+  --ink: #14243a;
+  --cream: #f3efe3;
+  --red: #c83b32;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.hero {
+  position: relative;
+  min-height: 760px;
+  height: 92vh;
+  color: var(--white);
+  background:
+    linear-gradient(90deg, rgba(10, 25, 43, .78) 0%, rgba(10, 25, 43, .25) 58%, rgba(10, 25, 43, .08) 100%),
+    url("images/alberta1.jpg") center 58% / cover no-repeat;
+}
+
+.nav {
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 5.5%;
+  border-bottom: 1px solid rgba(255, 255, 255, .35);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Oswald", sans-serif;
+  font-size: 20px;
+  letter-spacing: .16em;
+}
+
+.brand-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 42px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.nav-links a {
+  padding: 8px 0;
+  border-bottom: 1px solid transparent;
+}
+
+.nav-links a:hover {
+  border-color: currentColor;
+}
+
+.hero-content {
+  position: absolute;
+  left: 10%;
+  bottom: 13%;
+  max-width: 650px;
+}
+
+.eyebrow,
+.section-label {
+  margin: 0 0 24px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(88px, 11vw, 170px);
+  font-weight: 600;
+  line-height: .78;
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+}
+
+.hero-copy {
+  max-width: 510px;
+  margin: 32px 0 28px;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.text-link {
+  display: inline-flex;
+  gap: 16px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid currentColor;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.hero-index {
+  position: absolute;
+  right: 5.5%;
+  bottom: 7%;
+  font-family: "Oswald", sans-serif;
+  font-size: 13px;
+  letter-spacing: .18em;
+  writing-mode: vertical-rl;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 50px;
+  padding: 110px 8%;
+}
+
+.intro .section-label {
+  color: var(--red);
+}
+
+.intro-copy h2,
+.section-heading h2,
+.prairie h2 {
+  margin: 0;
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(60px, 7vw, 105px);
+  font-weight: 600;
+  line-height: .92;
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+}
+
+.intro-copy p {
+  max-width: 660px;
+  margin: 34px 0 0;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.stats {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 40px 0 0;
+  padding-top: 28px;
+  border-top: 1px solid rgba(20, 36, 58, .25);
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats dt {
+  font-family: "Oswald", sans-serif;
+  font-size: 38px;
+}
+
+.stats dd {
+  margin: 4px 0 0;
+  color: #687183;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.explore {
+  padding: 90px 5.5% 120px;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 54px;
+}
+
+.section-heading .section-label {
+  order: 2;
+  color: #d8dce3;
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: repeat(2, 290px);
+  gap: 18px;
+}
+
+.destination {
+  position: relative;
+  overflow: hidden;
+}
+
+.destination-large {
+  grid-row: 1 / 3;
+}
+
+.destination img {
+  height: 100%;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.destination:hover img {
+  transform: scale(1.025);
+}
+
+.destination-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 70px 28px 26px;
+  background: linear-gradient(transparent, rgba(8, 18, 31, .88));
+}
+
+.destination-overlay p {
+  margin: 0 0 8px;
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.destination-overlay h3 {
+  margin: 0 0 4px;
+  font-family: "Oswald", sans-serif;
+  font-size: 36px;
+  text-transform: uppercase;
+}
+
+.destination-overlay span {
+  color: #d6dbe3;
+  font-size: 13px;
+}
+
+.prairie {
+  position: relative;
+  height: 650px;
+  color: var(--white);
+}
+
+.prairie::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(15, 31, 48, .78), rgba(15, 31, 48, .05));
+}
+
+.prairie img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.prairie-content {
+  position: absolute;
+  z-index: 1;
+  left: 8%;
+  bottom: 16%;
+}
+
+.prairie h2 {
+  margin-bottom: 38px;
+  font-size: clamp(68px, 8vw, 112px);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  padding: 15px 20px;
+  border: 1px solid rgba(255, 255, 255, .7);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding: 42px 5.5%;
+  color: var(--ink);
+  background: var(--cream);
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+footer p:nth-child(2) {
+  text-align: center;
+}
+
+footer p:last-child {
+  text-align: right;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    min-height: 680px;
+  }
+
+  .nav {
+    height: 78px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .hero-content {
+    left: 7%;
+    right: 7%;
+    bottom: 11%;
+  }
+
+  .hero h1 {
+    font-size: 82px;
+  }
+
+  .hero-copy {
+    font-size: 16px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    padding: 70px 7%;
+  }
+
+  .stats {
+    grid-column: 1;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 440px 300px 300px;
+  }
+
+  .destination-large {
+    grid-row: auto;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-heading .section-label {
+    margin-top: 20px;
+  }
+
+  .prairie {
+    height: 580px;
+  }
+
+  footer {
+    grid-template-columns: 1fr auto;
+  }
+
+  footer p:nth-child(2) {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .nav-links a:first-child {
+    display: none;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .hero h1 {
+    font-size: 68px;
+  }
+
+  .hero-index {
+    display: none;
+  }
+
+  .intro-copy h2,
+  .section-heading h2 {
+    font-size: 58px;
+  }
+
+  .stats {
+    gap: 20px;
+  }
+
+  .stats dt {
+    font-size: 28px;
+  }
+
+  .explore {
+    padding: 70px 5% 80px;
+  }
+
+  .prairie-content {
+    left: 7%;
+  }
+
+  .footer-brand .brand-mark {
+    width: 32px;
+    height: 32px;
+  }
+}
