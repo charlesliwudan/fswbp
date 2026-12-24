@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basketball Scoreboard</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="scoreboard">
+      <header class="scoreboard__header">
+        <p class="kicker">COURTSIDE</p>
+        <h1>Basketball Scoreboard</h1>
+      </header>
+
+      <section class="teams" aria-label="Scoreboard">
+        <article class="team">
+          <h2>HOME</h2>
+          <div class="score" id="home-score" aria-live="polite">0</div>
+          <div class="controls" aria-label="Home team scoring">
+            <button type="button" data-team="home" data-points="1">+1</button>
+            <button type="button" data-team="home" data-points="2">+2</button>
+            <button type="button" data-team="home" data-points="3">+3</button>
+          </div>
+        </article>
+
+        <div class="period" aria-label="Period">
+          <span>PERIOD</span>
+          <strong id="period">1</strong>
+        </div>
+
+        <article class="team">
+          <h2>GUEST</h2>
+          <div class="score" id="guest-score" aria-live="polite">0</div>
+          <div class="controls" aria-label="Guest team scoring">
+            <button type="button" data-team="guest" data-points="1">+1</button>
+            <button type="button" data-team="guest" data-points="2">+2</button>
+            <button type="button" data-team="guest" data-points="3">+3</button>
+          </div>
+        </article>
+      </section>
+
+      <footer class="actions">
+        <button type="button" id="period-btn">Next period</button>
+        <button type="button" id="reset-btn" class="reset">New game</button>
+      </footer>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
