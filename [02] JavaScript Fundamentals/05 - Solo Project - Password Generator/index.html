@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="generator">
+      <header>
+        <p class="eyebrow">Random password tool</p>
+        <h1>Generate a <span>secure password</span></h1>
+        <p class="subtitle">Never use an insecure password again.</p>
+      </header>
+
+      <div class="length-control">
+        <label for="length">Password length</label>
+        <div class="length-input">
+          <input id="length" type="range" min="8" max="32" value="15" />
+          <output id="length-output" for="length">15</output>
+        </div>
+      </div>
+
+      <button id="generate-btn" type="button">Generate passwords</button>
+
+      <div class="password-list" aria-live="polite">
+        <div class="password-row">
+          <output id="password-one" class="password"></output>
+          <button class="copy-btn" type="button" data-password="password-one" aria-label="Copy first password">Copy</button>
+        </div>
+        <div class="password-row">
+          <output id="password-two" class="password"></output>
+          <button class="copy-btn" type="button" data-password="password-two" aria-label="Copy second password">Copy</button>
+        </div>
+      </div>
+      <p id="copy-status" class="copy-status" role="status"></p>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
